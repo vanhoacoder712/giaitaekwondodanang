@@ -1,0 +1,6 @@
+{
+  "name": "Điều hành Giải Taekwondo - TST",
+  "description": "Hệ thống điều hành giải đấu Taekwondo chuyên nghiệp - bốc thăm sơ đồ WT, sắp xếp trọng tài, chia lịch và cập nhật tỷ số trực tiếp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
